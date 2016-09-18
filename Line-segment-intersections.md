@@ -1,0 +1,3 @@
+# Line segment intersections
+
+In order to connect together separate GPS tracks and routes, we need to know where they intersect. So we need an algorithm to discover the intersections of a set of line segments, for example, the [Bentley-Ottman algorithm](https://en.wikipedia.org/wiki/Bentley%E2%80%93Ottmann_algorithm). I have not found an implementation in javascript. In C++, the [CGAL library](http://www.cgal.org/) has an implementation. All we need now is to use [emscripten](emscripten) to generate asm.js from the C++ ...
